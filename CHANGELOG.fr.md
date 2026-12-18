@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=069a43f2bb4f35a85ff30ebbfb7d433080b41d76b65d832b687fe53f40b805d2 -->
+<!-- phil-dev source-sha256=b0f2e0e2ba0268a3492b355ddba43f25bf561b790509c2908dad5cbfce12b72b -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,16 @@
 Tous les changements notables de `tilttek/reading-quests` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-18
+
+### Sécurité
+
+- `ReadingRecorder::record()` et la documentation de l'enregistrement demandent à l'application d'écrire le journal et
+  la progression dans une même transaction : une progression refusée à sa version laisse sinon le crédit de son pas dans
+  le journal (audit T-59).
+- Exige `tilttek/quests` 0.5.1-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.1.1-alpha - 2026-12-16
 

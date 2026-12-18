@@ -6,6 +6,15 @@ All notable changes to `tilttek/reading-quests` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.2-alpha - 2026-12-18
+
+### Security
+
+- `ReadingRecorder::record()` and the documentation of recording ask the application to write the journal and the
+  progress in one transaction: a progress refused at its version otherwise leaves the credit of its step in the journal
+  (audit T-59).
+- Requires `tilttek/quests` 0.5.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.1-alpha - 2026-12-16
 
 ### Changed
