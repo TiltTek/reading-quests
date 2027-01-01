@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ab91e525b521f72145b68e1d7ddce8a20fa8e5bbcfa5a1dcb0fe2426240ae963 -->
+<!-- phil-dev source-sha256=f5088557ad883fcb9ec267948b490e45034182283cf862d7e4cbb7dcadba8598 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `tilttek/reading-quests` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2027-01-01
+
+### Modifié
+
+- Exige `tilttek/quests` 0.6, la version mineure qu'ouvre sa branche principale, et aucune plus ancienne.
+- Accepte `tilttek/activity` 0.2, la version mineure qu'ouvre sa branche principale, ainsi que 0.1.
 
 ## 0.2.0-alpha - 2026-12-26
 
